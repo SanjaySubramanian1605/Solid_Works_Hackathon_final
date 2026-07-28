@@ -1,0 +1,15 @@
+# Dataset
+images/
+
+# Python virtual environment
+yolo_env/
+
+# Model weights
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
